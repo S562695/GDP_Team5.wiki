@@ -11,8 +11,10 @@ The system **SHALL**/**MUST**:
 
 The system **SHOULD**:  
 * Introduce biometric user identification, such as Touch ID or Face ID.  
-* Provide a simple user interface for entering and amending donor information. Make blood donation appointments available to donors.  
-* Allow contributors and recipients to interact through a chat or message tool. Permit people to critique and grade their donations.  
+* Provide a simple user interface for entering and amending donor information. 
+* Make blood donation appointments available to donors.  
+* Allow contributors and recipients to interact through a chat or message tool.  
+* Permit people to critique and grade their donations.  
 * Provide informational materials on the value of blood donation.  
 
 
