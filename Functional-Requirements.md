@@ -1,4 +1,4 @@
-The system **SHALL**:
+The system **SHALL**/**MUST**:
 Offer a user registration feature.
 Use legitimate credentials to authenticate registered users.
 Permit users to look for blood donors by location and blood type.
