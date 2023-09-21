@@ -3,8 +3,7 @@ The system **SHALL**/**MUST**:
 * Use legitimate credentials to authenticate registered users.  
 * Permit users to look for blood donors by location and blood type and make blood donation requests to available donors.     
 * When a blood request matches a donor's blood type and location, notify the donors.  
-* keep a safe database of authorized blood donors.  
-* Monitor and control the blood supply levels.  
+* keep a safe database of authorized blood donors and monitor and control the blood supply levels.  
 * Give authorized staff the ability to maintain and update donor data.  
 * Give a way for others to reach you in case of an emergency.  
 
