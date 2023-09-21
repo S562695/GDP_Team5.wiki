@@ -7,7 +7,7 @@ The system **SHALL**/**MUST**:
 * keep a safe database of authorized blood donors.  
 * Monitor and control the blood supply levels.  
 * Give authorized staff the ability to maintain and update donor data.  
-* Give a way for others to reach you in case of an emergency. 10. Provide user interface and communication in many languages.  
+* Give a way for others to reach you in case of an emergency.  
 
 The system **SHOULD**:  
 * Introduce biometric user identification, such as Touch ID or Face ID.  
