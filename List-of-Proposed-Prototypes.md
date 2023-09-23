@@ -1,23 +1,15 @@
-**Blood Donation History:**
+**User Authentication:**
 
-Make it possible for users to view their historical history of donations.
-Include information such the blood type, location, and date of the donation.
-screens for accessing and displaying donation history in prototype form.
+A prototype for the login and registration system that enables users to register, log in, and access their profiles.  
 
 **Blood Availability:**
 
-Create displays that blood bank managers may use to track and adjust the number of blood units available.
-Set up a mechanism to keep an eye on the blood supply in real time.
-Displays in prototype form for managing blood stock by administrators. 
+A prototype that creates and displays that blood bank managers may use to track and adjust the number of blood units available. Set up a mechanism to keep an eye on the blood supply in real-time and display it in prototype form for managing bloodstock administrators. 
 
 **Donor Registration:**
 
-That Create forms on which donors may register and provide their personal data.
-Permit donors to change their contact information in their profile.
-Make it possible for donors to examine their history of contributions.
+A prototype that creates forms on which donors may register and provide their personal data. Permit donors to change their contact information in their profile. Make it possible for donors to examine their history of contributions.
 
-**Blood Donation Request:**
+**Donation management:**  
 
-Design the user interface for entering and submitting requests for blood donations.
-Give consumers the option to choose the location, urgency, and blood type.
-Screen prototypes for entering and viewing contribution requests.
+A prototype for organizing the blood donation process from the donor's perspective, which includes setting up appointments, getting reminders, and monitoring the donation procedure.  
