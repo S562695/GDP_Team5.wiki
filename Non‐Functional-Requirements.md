@@ -11,19 +11,19 @@ Non-functional requirements are the qualities or attributes of a system that des
 *   The app should be able to handle an increasing number of users and data without a decline in performance.
 *   It should support horizontal scalability by allowing easy addition of resources or components as the demand grows.
 
-4.  Reliability:
+3.  Reliability:
 
 *   The app should have a high level of reliability, ensuring that it functions consistently without unexpected crashes or errors.
 *   It should be able to handle potential network interruptions or other temporary failures gracefully.
 *   The app should have proper error handling and recovery mechanisms to guide users and prevent data loss.
 
-5.  Usability and User Experience:
+4.  Usability and User Experience:
 
 *   The app should have an intuitive, user-friendly interface that is easy to navigate.
 *   It should be accessible to users with different levels of technological expertise.
 *   The app should have clear and concise instructions or tooltips to assist users while interacting with the system.
 
-6.  Localization:
+5.  Localization:
 
 *   The app should be designed in a modular and well-structured manner to allow easy maintenance and updates.
 *   It should use appropriate coding practices and follow design patterns to enhance code reusability and maintainability.
