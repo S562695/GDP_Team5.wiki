@@ -26,16 +26,16 @@ Input: Preferred date, time, and location.
 System Action: Checks the availability of slots and reserves an appointment for the user.
 Output: Confirmation message displaying the scheduled appointment details.
 
-Use Case 5: Receive Notifications
+Use Case 5: Receive Notifications for admin and users
 Description: Sends notifications to users regarding blood donation camp announcements, urgent blood requests, and appointment reminders.
 User Goal: To stay updated with relevant information related to blood donation.
 Input: N/A.
 System Action: Sends notifications to the user's device based on predefined criteria.
 Output: Notification alerts are displayed on the user's device.
 
-Use Case 6: Profile Management
+Use Case 6: Profile Management  
 Description: Allows users and admin to manage their personal profiles, including contact information, preferences, and donation history.
-User Goal: To maintain and update their profile information within the iOS application.
+User Goal: To maintain and update their profile information within the iOS application.  
 Input: Details for donors(Donor Name, Donor ID, Donor Blood Group, Donor Medical report, Donor Address, Donor Contact number, and others) and patients( Patient Name, Patient ID, Patient Blood Group, Patent Disease, and others). 
-System Action: Provides users an interface to view, edit, and update their profile information. The system stores the changes in the database.
-Output: Confirmation message indicating successful profile updates, and updated profile information displayed in the app.
+System Action: Provides users an interface to view, edit, and update their profile information. The system stores the changes in the database.  
+Output: Confirmation message indicating successful profile updates, and updated profile information displayed in the app.  
