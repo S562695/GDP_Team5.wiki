@@ -1,5 +1,6 @@
 The system **SHALL**/**MUST**:  
-* Offering a user registration feature.  
+* Offering a user registration and admin registration feature. 
+* Offering profile management for donor and patient. 
 * Use legitimate credentials to authenticate registered users.  
 * Permit users to look for blood donors by location and blood type and make blood donation requests to available donors.     
 * When a blood request matches a donor's blood type and location, notify the donors.  
