@@ -21,6 +21,9 @@ A draft version of an opt-in page, a prototype login page with a draft password 
 **Patient Prototype:**
 
 
-Prototype of the patient profile management page with Prototype of search page which can View the prototype donor page accessing the FAQ prototype page with Live chat prototype page, Prototype request page sent which sends Accept/reject the answer page with a notification page that Schedules the draft page and patient also gets the prototype of a gift option page
+a prototype of the website where patients manage their profiles and a prototype of the search page that can Examine the prototype donor page, the FAQ prototype page, the live chat prototype page, the prototype request page that provides an option to accept or reject the answer page along with a notification page that schedules the draft page, and the prototype gift option page that is delivered to the patient.
 
+**Admin Prototype:**
+
+Prototype Donor/Patient/Admin login page that can control all Prototype Donor/Patient/Banking Profile Page, Prototype Admin Relations Page, Prototype Admin Support/Chat Features Page and Prototype Admin Home Page
 
