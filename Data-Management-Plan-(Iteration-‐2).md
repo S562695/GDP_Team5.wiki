@@ -1,4 +1,4 @@
-# Data Management Plan (Iteration – 2):
+
 
 **Data Summary**  
 The key data entities needed are:
