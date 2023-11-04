@@ -1,6 +1,6 @@
 # Data Management Plan (Iteration – 2):
 
-**Data Summary**
+**Data Summary**  
 The key data entities needed are:
 * Donor: name, contact info, blood type, medical report
 * Patient: name, contact info, blood type needed, medical report
