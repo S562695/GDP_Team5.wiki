@@ -22,43 +22,79 @@ Which tasks from the previous iteration plan will you move to this current plan?
 
 Assignment of tasks:  
 
-Naga Lakshmi:  
-- Build donor management module  
-   - Register new donors  
-   - View/edit donor profiles  
-   - Manage donation history  
-- Write tests for donor management   
+Naga Lakshmi: Build Donor Management Module  
 
-Kalpana:   
-- Integrate live chat feature  
-   - Research chat options  
-   - Implement selected platform  
-   - Test chat flows  
+Task:  
+* Develop a user-friendly interface for donor registration.  
+* Implement a system for donors to view and edit their profiles.  
+* Create functionality to manage donation history.  
+Verification:  
+* Demonstration of the donor registration process.  
+* Unit tests for profile editing and donation history.  
 
-Meghala:  
-- Create patient request blood page  
-   - Request form  
-   - Validation checks  
-   - Submit requests  
-- Style pages  
+Kalpana: Integrate Live Chat Feature  
+Task:  
+* Research and select a suitable live chat platform.  
+* Integrate the chosen live chat feature into the application.  
+* Test the chat flows to ensure smooth communication.  
+Verification:  
+* Demonstration of live chat functionality within the app.  
+* Test cases validating different chat scenarios.  
 
-Meghana:  
-- Implement notifications  
-   - Push notifications  
-   - In-app notifications  
-   - Notification settings  
-- Document notification feature  
+Meghala: Create Patient Request Blood Page  
+Task:  
+* Design an intuitive user interface for the blood request form.  
+* Implement validation checks for the request form.  
+* Develop functionality to submit blood requests.  
+* Style the pages for a visually appealing experience.  
+Verification:  
+* Demonstration of the blood request process.  
+* Unit tests for form validation and submission.  
 
-Greeshma:   
-- Build medical reports  
-   - Generate reports  
-   - View reports  
-   - Mark critical values  
-- Cross-browser testing  
+Meghana: Implement Notifications  
+Task:  
+* Integrate push notifications for relevant events.  
+* Develop in-app notification features.  
+* Implement settings for users to manage notifications.  
+Verification:  
+* Demonstration of push and in-app notifications.  
+* Unit tests for notification-related functions.  
 
-Anuradha:  
-- Create FAQ page  
-   - Display questions  
-   - Search answers  
-   - Suggest new questions  
-- Accessibility review  
+Greeshma: Build Medical Reports  
+Task:  
+* Implement a system for generating medical reports.  
+* Develop functionality for users to view their medical reports.  
+* Implement a feature to mark critical values.  
+Verification:  
+* Demonstration of generating and viewing medical reports.  
+* Unit tests for report generation and critical value marking.  
+
+Anuradha: Create FAQ Page  
+Task:  
+* Design and implement a page for frequently asked questions.  
+* Implement search functionality for finding answers.  
+* Allow users to suggest new questions for the FAQ.  
+* Conduct an accessibility review.  
+Verification:  
+Demonstration of displaying and searching FAQs.  
+Test cases for user interaction with the FAQ page.  
+
+**Concrete Plan for Verification:**  
+Implement notifications:  
+- Demonstration of push and in-app notifications.  
+- Unit tests for notification-related functions.  
+Build FAQ page:  
+- Demonstration of displaying and searching FAQs.  
+- Unit tests for FAQ functionalities.  
+Donor management:  
+- Demonstration of donor registration and profile management.  
+- Unit tests for donor management functions.  
+Build Live chat:  
+- Demonstration of live chat functionality.  
+- Unit tests for chat features.  
+Patients Medical Report:  
+- Demonstration of generating and viewing medical reports.  
+- Unit tests for medical report features.  
+Patients Request Blood:  
+- Demonstration of the blood request process.  
+- Unit tests for request blood functionalities.  
