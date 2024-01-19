@@ -1,4 +1,4 @@
-The iteration plan for our team working on a Blood Bank IOS application for GDP-2:  
+The iteration plan for our team working on a Blood Bank IOS application for Week-2:  
 
 What tasks from the previous iteration plan did not get completed?
 - Implement notifications   
