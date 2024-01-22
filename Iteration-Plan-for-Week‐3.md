@@ -1287,12 +1287,46 @@ table.MsoTableGrid
 
   | Tasks | Verification
 -- | -- | --
-Naga Lakshmi | ·         Implement donor registration form     ·         Name, contact info, eligibility     ·         Input validation     ·         Unit tests for form submission | ·         Demonstration of form workflow   ·         Review passing unit tests
-Kalpana | ·         Build view donor profile page   ·         Display information   ·         Last donation date   ·         Cross browser testing | ·         Screenshots of profiles in different browsers
-Meghala | ·         Develop donation history tracking   ·         Log new donations   ·         View records over time   ·         Statistical reporting | ·         Demo logging new donations   ·         Review statistical report exports
-Greeshma | ·         Implement blood supply inventory   ·         Track blood types   ·         Manage availability   ·         Automated quantity updates | ·         Screenshots of inventory dashboard   ·         Audit trail of quantity changes
-Anuradha | ·         Build emergency request workflow   ·         Request critical blood types   ·         Prioritization system   ·         Notifications | ·         Demo emergency request process   ·         Review code and tests
-Meghana | ·         Data validation and security   ·         Input sanitization   ·         SQL injection prevention   ·         Access controls | ·         Running penetration tests   ·         Reviewing code
+Naga Lakshmi | ·         Implement donor registration form     
+·         Name, contact info, eligibility    
+·         Input validation    
+·         Unit tests for form submission |
+·         Demonstration of form workflow  
+·         Review passing unit tests
+Kalpana | 
+·         Build view donor profile page 
+·         Display information  
+·         Last donation date  
+·         Cross browser testing | 
+·         Screenshots of profiles in different browsers
+Meghala | 
+·         Develop donation history tracking
+·         Log new donations   
+·         View records over time   
+·         Statistical reporting | 
+·         Demo logging new donations   
+·         Review statistical report exports
+Greeshma | 
+·         Implement blood supply inventory   
+·         Track blood types   
+·         Manage availability   
+·         Automated quantity updates | 
+·         Screenshots of inventory dashboard   
+·         Audit trail of quantity changes
+Anuradha | 
+·         Build emergency request workflow   
+·         Request critical blood types   
+·         Prioritization system   
+·         Notifications | 
+·         Demo emergency request process   
+·         Review code and tests
+Meghana | 
+·         Data validation and security   
+·         Input sanitization   
+·         SQL injection prevention   
+·         Access controls | 
+·         Running penetration tests   
+·         Reviewing code
 
 
 
