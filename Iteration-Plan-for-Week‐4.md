@@ -1,10 +1,14 @@
 The iteration plan for week-4 for Blood Bank System using IOS is  
-**What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**  
+**What tasks from the previous iteration plan did not get completed?**  
 1. Implement notifications
 1. Build FAQ page
-1. Build Live chat
 1. Patients Medical Report
-1. Patients Request Blood (Yet to be completed)  
+1. Patients Request Blood    
+
+**Why did they not get completed?**  
+1. Due to time-management
+1. Needed to focus on core user flows first before secondary features
+1. Ran out of time in previous iteration  
 
 **Which tasks from the previous iteration plan will you move to this current plan?**  
-Due to time-management
+
