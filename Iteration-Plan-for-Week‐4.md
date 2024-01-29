@@ -11,4 +11,8 @@ The iteration plan for week-4 for Blood Bank System using IOS is
 1. Ran out of time in previous iteration  
 
 **Which tasks from the previous iteration plan will you move to this current plan?**  
+1. Building FAQ page  
+1. Patients Request Blood  
+
+**Assignment of tasks:**  
 
