@@ -1,4 +1,4 @@
-The iteration plan for week-4 for Blood Bank System using IOS is  
+### The iteration plan for week-4 for Blood Bank System using IOS is:  
 **What tasks from the previous iteration plan did not get completed?**  
 1. Implement notifications
 1. Build FAQ page
@@ -25,3 +25,15 @@ The iteration plan for week-4 for Blood Bank System using IOS is
 | Greeshma | Design and implement the notification system for notifying donors when their blood type matches a patient's request. | Test the notification system to ensure timely and accurate delivery of notifications. Verify that donors receive notifications on their registered devices. |
 | Anuradha | Implement the emergency contact feature, allowing users to reach out in case of emergencies. | Test the functionality to ensure that emergency contacts can be easily accessed from the app's interface. Verify that contact information is securely stored and accessible when needed. |
 
+**Concrete Plan for Verification:**  
+
+1. Design and Implement FAQ Section: Showcase the FAQ section's user interface and ensure inquiries are received and addressed.
+2. Populate FAQ Section: Populate the FAQ with relevant questions and accurate answers based on stakeholder feedback.
+3. Develop UI for Patient Blood Request Feature: Demonstrate the user-friendly interface for submitting blood requests.
+4. Implement Backend Logic for Blood Requests: Demonstrate the functionality for processing and matching patient blood requests with donors.
+5. Design and Implement Notification System: Showcase the notification system for notifying donors of matching blood requests.
+6. Implement Emergency Contact Feature: Demonstrate the feature allowing users to provide emergency contact information.
+7. Ensure Usability and Accessibility: Verify the usability and accessibility of all implemented features.
+8. Conduct Stakeholder Feedback Session: Gather feedback from stakeholders to validate feature completeness and effectiveness.
+9. Perform User Acceptance Testing: Conduct user acceptance testing to ensure all features meet user expectations.
+10. Document and Review Demonstration Results: Document demonstration results and review them with the team to address any outstanding issues or improvements needed.
