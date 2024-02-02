@@ -2,7 +2,8 @@
 **What tasks from the previous iteration plan did not get completed?**  
 1. Implement notifications
 1. Patients Medical Report
-1. Patients Request Blood    
+1. Patients Request Blood  
+1. Implement Live chat  
 
 **Why did they not get completed?**  
 1. Due to time-management
@@ -12,6 +13,7 @@
 **Which tasks from the previous iteration plan will you move to this current plan?**   
 1. Patients Request Blood  
 1. Patients Medical Report  
+1. Implement Live chat
 
 **Assignment of tasks:**  
 
