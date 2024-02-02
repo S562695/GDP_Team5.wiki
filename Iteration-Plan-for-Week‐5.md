@@ -26,5 +26,11 @@
 | Greeshma     | Develop functionality for generating patient medical reports based on stored data                                              | Test medical report generation process to ensure that reports are generated accurately and include all relevant information.  |
 | Anuradha     | Integrate live chat functionality for patients                                                                                  | Test live chat functionality to ensure smooth communication between patients and support staff.                                |
 
+**Concrete Plan for Verification:**  
 
-
+1. Implement UI for patient blood request form: Demonstrate the functioning UI with all required input fields and validation checks.  
+1. Design and implement validation checks for patient blood request form: Showcase various scenarios where validation checks are triggered and verify that appropriate error messages are displayed.  
+1. Implement notification system for notifying donors: Provide a demonstration where donors receive notifications upon matching blood requests, confirming timely and accurate delivery.  
+1. Design UI for patients to view their medical reports: Present the UI interface allowing patients to access and view their medical reports seamlessly.
+1. Develop functionality for generating patient medical reports: Display generated medical reports, ensuring they contain accurate patient data and relevant medical information.
+1. Integrate live chat functionality for patients: Conduct a live chat session between patients and support staff, demonstrating smooth communication and interaction.
