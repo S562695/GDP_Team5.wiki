@@ -1,4 +1,4 @@
-### The iteration plan for week-4 for Blood Bank System using IOS is:  
+### The iteration plan for week-5 for Blood Bank System using IOS is:  
 **What tasks from the previous iteration plan did not get completed?**  
 1. Implement notifications
 1. Patients Medical Report
