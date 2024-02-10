@@ -1,1 +1,1 @@
-#The iteration plan for week-5 for Blood Bank System using IOS is:  
+The iteration plan for week-5 for Blood Bank System using IOS is:
