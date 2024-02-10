@@ -26,18 +26,18 @@
 
 **Concrete Plan for Verification:**  
 
-* Design UI for notification system:
+* _Design UI for notification system:_
 1. Present the UI interface for notifications and verify its clarity and intuitiveness for users.
-*Implement functionality for sending notifications:
+* _Implement functionality for sending notifications:_
 1. Test the notification system to ensure that notifications are sent promptly and accurately to users.
-* Integrate notification system with backend:
+* _Integrate notification system with backend:_
 1. Verify seamless integration between the notification system and backend services for real-time updates.
-* Implement UI for patient medical report:
+* _Implement UI for patient medical report:_
 1. Demonstrate the functioning UI with all required input fields and layout.
 1. Verify that UI elements capture necessary patient information accurately.
-* Develop functionality for generating patient medical reports based on stored data:
+* _Develop functionality for generating patient medical reports based on stored data:_
 1. Test the medical report generation process with stored patient data.
 1. Verify that generated reports contain accurate patient information and relevant medical data.
-* Design UI for patients to view their medical reports:
+* _Design UI for patients to view their medical reports:_
 1. Present the UI interface allowing patients to access and view their medical reports seamlessly.
 1. Ensure intuitive navigation and user-friendly design.
