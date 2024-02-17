@@ -11,20 +11,14 @@
 **Which tasks from the previous iteration plan will you move to this current plan?**   
 1. Implement notifications  
 
+**Assignment of tasks:**  
 
-
-<html>
-<body>
-<!--StartFragment-->
-Student | Task | Verification
--- | -- | --
-Naga | Design notification UI elements | Demonstration of notification UI elements
+| **Student**  | **Tasks**                                                                                                                      | **Verification**                                                                                                               |
+|--------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+Naga Lakshmi | Design notification UI elements | Demonstration of notification UI elements
 Meghana | Implement notification UI components and user settings for managing notification preferences | Demonstration of notification UI elements and ability to manage notification settings
 Anuradha | Develop backend API endpoints for sending notifications to users | Successful implementation and testing of backend API endpoints for sending notifications
 Meghala | Implement logic for triggering notifications based on user actions/events | Demonstration of notifications being triggered correctly based on predefined user actions/events
 Kalpana | Handle notification permissions and display logic based on user preferences | Verification of proper handling of notification permissions and UI display based on preferences
-Greeshma | Implement testing for notification functionality | Successful completion and execution of unit tests for notification functionality
+Greeshma | Implement testing for notification functionality | Successful completion and execution of unit tests for notification functionality.                  |
 
-<!--EndFragment-->
-</body>
-</html>
