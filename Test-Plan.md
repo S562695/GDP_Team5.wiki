@@ -10,15 +10,14 @@
 
 This test plan serves as a comprehensive guide for evaluating the Blood Bank System iOS application's functionality, usability, and reliability. By systematically testing diverse features and functionalities, the goal is to ensure the application aligns with specified requirements, delivering a seamless and dependable user experience. This document outlines the testing approach, objectives, and constraints, providing a roadmap for testers to identify and address any issues, thereby enhancing the overall quality of the application.
 
-    * **Purpose of the document:** This document serves as a structured framework for testing the Blood Bank System iOS application. It aims to provide 
-      clarity and guidance to testers in evaluating the application against defined requirements, ensuring it delivers an optimal user experience.
-    * **Summary of the goals of the test plan:** The primary objective of this test plan is to conduct comprehensive testing of the Blood Bank System iOS 
-      application. Key focus areas include user registration, profile management, donor-patient interaction, notification system, and emergency contact 
-      functionality. The overarching goal is to identify and rectify any potential issues or deficiencies, thereby enhancing the application's 
-      reliability and usability.
-    * **Constraints:** Testing activities will be bound by available resources, encompassing devices and testing tools. Additionally, constraints may 
-      arise due to limitations in sample data availability and simulated scenarios. Time constraints may also impact the depth and breadth of testing, 
-      necessitating prioritization of critical functionalities.
+* **Purpose of the document:** This document serves as a structured framework for testing the Blood Bank System iOS application. It aims to provide 
+clarity and guidance to testers in evaluating the application against defined requirements, ensuring it delivers an optimal user experience.
+* **Summary of the goals of the test plan:** The primary objective of this test plan is to conduct comprehensive testing of the Blood Bank System iOS 
+application. Key focus areas include user registration, profile management, donor-patient interaction, notification system, and emergency contact 
+functionality. The overarching goal is to identify and rectify any potential issues or deficiencies, thereby enhancing the application's reliability and usability.
+* **Constraints:** Testing activities will be bound by available resources, encompassing devices and testing tools. Additionally, constraints may 
+arise due to limitations in sample data availability and simulated scenarios. Time constraints may also impact the depth and breadth of testing, 
+necessitating prioritization of critical functionalities.
 
 ### References
 
