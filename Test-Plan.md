@@ -52,10 +52,10 @@ necessitating prioritization of critical functionalities.
 
 | Feature description                                 | List of functional requirements | Rationale                                                         |
 |-----------------------------------------------------|--------------------------------|-------------------------------------------------------------------|
-| Non-disclosure of personal information to third parties | FR 17.1                   | Preserves user privacy and complies with data protection regulations|
-| Restricted visibility of donor data to unauthorized users | FR 18.1                 | Ensures data confidentiality and protects against unauthorized access|
-| Anonymous access restriction to donor records      | FR 19.1                         | Preserves user privacy and prevents misuse of donor data        |
-| Limited retention of private medical records       | FR 20.1                         | Adheres to privacy regulations and minimizes data storage risks |
+| Non-disclosure of personal information to third parties | FR 1.1                   | Preserves user privacy and complies with data protection regulations|
+| Restricted visibility of donor data to unauthorized users | FR 1.2                 | Ensures data confidentiality and protects against unauthorized access|
+| Anonymous access restriction to donor records      | FR 1.3                         | Preserves user privacy and prevents misuse of donor data        |
+| Limited retention of private medical records       | FR 1.4                         | Adheres to privacy regulations and minimizes data storage risks |
 
 ### Approach
 
