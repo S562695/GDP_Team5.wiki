@@ -16,12 +16,12 @@
 
 Member | Task | Verification
 -- | -- | --
-Meghana Gade | Create Donor name label in Patient's Medical Report in UI. | Verify label appearance in the UI.
+Meghana Gade | Create donor name label in Patient's Medical Report in UI. | Verify donor name label appearance in the UI.
 Naga Lakshmi Konanki | Implement modifications in UI design related to Patient's Medical Report. | Verify UI changes align with design.
-Greeshma Jale | Create Donor address label in Patient's Medical Report in UI. | Verify label appearance in the UI.
+Greeshma Jale | Create donor address label in Patient's Medical Report in UI. | Verify donor address label appearance in the UI.
 Kalpana Bolla | Modify design screens in UI. | Verify UI changes align with design.
-Anuradha Gudimetla | Create Donor contact number label in the Patient's Medical Report in UI. | Verify label appearance in the UI.
-Meghala Anumolu | Create donor ID label in Patient's Medical Report in UI. | Verify label appearance in the UI.
+Anuradha Gudimetla | Create donor contact number label in the Patient's Medical Report in UI. | Verify donor contact number label appearance in the UI.
+Meghala Anumolu | Create donor ID label in Patient's Medical Report in UI. | Verify donor ID label appearance in the UI.
 
 **Concrete Plan for Verification:**  
 
