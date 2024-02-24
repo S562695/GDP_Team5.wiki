@@ -13,9 +13,7 @@
 1. User Interface Design(Modifications) 
 
 **Assignment of tasks:**  
-<html>
-<body>
-<!--StartFragment-->
+
 Member | Task | Verification
 -- | -- | --
 Meghana Gade | Create Patients Medical Report label in UI. | Verify label appearance in the UI.
@@ -24,10 +22,6 @@ Greeshma Jale | Create Patients Medical Report label in UI. | Verify label appea
 Kalpana Bolla | Modify design screens in UI. | Verify UI changes align with design.
 Anuradha Gudimetla | Implement modifications in UI design related to Patients Medical Report. | Verify UI changes align with design.
 Meghala Anumolu | Create Patients Medical Report label in UI. | Verify label appearance in the UI.
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
 
 **Concrete Plan for Verification:**  
 
