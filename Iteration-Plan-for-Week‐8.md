@@ -18,7 +18,7 @@
 
 Member | Task | Verification
 -- | -- | --
-Meghana Gade | Create donor name, address, id, and contact number label in Patient's Medical Report in UI. | Verify donor name label appearance in the UI.
+Meghana Gade | Create donor name, address, id, and contact number label in Patient's Medical Report in UI. | Verify labels appearance in the UI.
 Naga Lakshmi Konanki | Implement modifications in UI design related to Patient's Medical Report. | Verify UI changes align with design.
 Greeshma Jale | Permit users to look for blood donors by location and blood type and make blood donation requests to available donors. | Verify whether users are permitted by location and blood type and make blood donation requests to available donors.
 Kalpana Bolla | Give authorized staff the ability to maintain and update donor data. | Verify that the donor data is updated.
