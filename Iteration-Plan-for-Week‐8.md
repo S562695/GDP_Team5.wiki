@@ -28,11 +28,15 @@ Meghala Anumolu | Provide informational materials on the value of blood donation
 **Concrete Plan for Verification:**  
 
 -> Verification for Patients Medical Report:
+Ensure the donor name label appears correctly in the UI.
+Verify that the Patient's Medical Report functionality aligns with the design.
 
-Ensure the patient's Medical Report labels appears correctly in the UI.  
-Verify that the Patients Medical Report functionality aligns with the design.  
+-> Verification for User Interface Design Modifications:
+Usability testing to gather feedback on the modified User Interface.
+Demonstration of the modified User Interface with stakeholders.
+Feedback collection and iteration based on usability test results.
 
--> Verification for User Interface Design Modifications:  
-Usability testing to gather feedback on the modified User Interface.  
-Demonstration of the modified User Interface with stakeholders.  
-Feedback collection and iteration based on usability test results.  
+->Verification for Functionalities not completed in demo-check:
+Retesting of the incomplete functionalities to ensure they meet demo-check criteria.
+Demonstration of each functionality to the project stakeholders.
+Feedback collection and iteration based on demo-check results.
