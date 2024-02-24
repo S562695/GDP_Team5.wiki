@@ -28,15 +28,26 @@ Meghala Anumolu | Provide informational materials on the value of blood donation
 **Concrete Plan for Verification:**  
 
 -> Verification for Patients Medical Report:  
-Ensure the donor name label appears correctly in the UI.  
-Verify that the Patient's Medical Report functionality aligns with the design.  
+Task: Check if the donor's name shows up correctly.  
+Demonstration: Look at the Patient's Medical Report and make sure the donor's name is displayed as it should be.  
 
 -> Verification for User Interface Design Modifications:  
-Usability testing to gather feedback on the modified User Interface.  
-Demonstration of the modified User Interface with stakeholders.  
-Feedback collection and iteration based on usability test results.  
+Task: Make sure the changes we made to the design look good.  
+Demonstration: Go through the Patient's Medical Report screen to see if the changes we made fit well with how it's supposed to look.  
 
-->Verification for Functionalities not completed in demo-check:  
-Retesting of the incomplete functionalities to ensure they meet demo-check criteria.  
-Demonstration of each functionality to the project stakeholders.  
-Feedback collection and iteration based on demo-check results.  
+-> Verification for Blood Donor Lookup and Donation Request Functionality:  
+Task: Test if users can find blood donors and request donations.  
+Demonstration: Try searching for blood donors by location and blood type, and see if we can successfully ask for blood donations from available donors.  
+
+-> Verification for Updating Donor Data by Authorized Staff:  
+Task: Confirm that staff can update donor information.  
+Demonstration: Check if authorized staff members can edit and update donor details like contact information and donation history.  
+
+-> Verification for Critique and Grade Donations Feature:  
+Task: Ensure users can give feedback on their donation experience.  
+Demonstration: Test if users can share their thoughts and rate their donation experience. Make sure their feedback gets recorded correctly.  
+
+-> Verification for Providing Informational Materials on Blood Donation:  
+Task: Check if users can access educational content about blood donation.  
+Demonstration: Look at the informational materials available in the system and see if they explain why blood donation is important in an easy-to-understand way.  
+
