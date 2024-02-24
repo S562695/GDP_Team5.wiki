@@ -36,7 +36,7 @@ Meghala Anumolu | Create Patients Medical Report label in UI. | Verify label app
 Ensure the Patients Medical Report label appears correctly in the UI.
 Verify that the Patients Medical Report functionality aligns with the design.
 
--> Verification for User Interface Design Modifications:
+-> Verification for User Interface Design Modifications:  
 Usability testing to gather feedback on the modified User Interface.
 Demonstration of the modified User Interface with stakeholders.
 Feedback collection and iteration based on usability test results.
