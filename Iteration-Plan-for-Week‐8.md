@@ -10,6 +10,7 @@
 
 **Which tasks from the previous iteration plan will you move to this current plan?**   
 1. Patients Medical Report  
+1. User Interface Design(Modifications) 
 
 **Assignment of tasks:**  
 <html>
