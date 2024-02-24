@@ -16,18 +16,18 @@
 
 Member | Task | Verification
 -- | -- | --
-Meghana Gade | Create Patients Medical Report label in UI. | Verify label appearance in the UI.
-Naga Lakshmi Konanki | Implement modifications in UI design related to Patients Medical Report. | Verify UI changes align with design.
-Greeshma Jale | Create Patients Medical Report label in UI. | Verify label appearance in the UI.
+Meghana Gade | Create Donor name label in Patient's Medical Report in UI. | Verify label appearance in the UI.
+Naga Lakshmi Konanki | Implement modifications in UI design related to Patient's Medical Report. | Verify UI changes align with design.
+Greeshma Jale | Create Donor address label in Patient's Medical Report in UI. | Verify label appearance in the UI.
 Kalpana Bolla | Modify design screens in UI. | Verify UI changes align with design.
-Anuradha Gudimetla | Implement modifications in UI design related to Patients Medical Report. | Verify UI changes align with design.
-Meghala Anumolu | Create Patients Medical Report label in UI. | Verify label appearance in the UI.
+Anuradha Gudimetla | Create Donor contact number label in the Patient's Medical Report in UI. | Verify label appearance in the UI.
+Meghala Anumolu | Create donor ID label in Patient's Medical Report in UI. | Verify label appearance in the UI.
 
 **Concrete Plan for Verification:**  
 
 -> Verification for Patients Medical Report:
 
-Ensure the Patients Medical Report label appears correctly in the UI.  
+Ensure the patient's Medical Report labels appears correctly in the UI.  
 Verify that the Patients Medical Report functionality aligns with the design.  
 
 -> Verification for User Interface Design Modifications:  
