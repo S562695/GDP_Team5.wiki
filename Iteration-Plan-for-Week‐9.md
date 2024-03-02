@@ -1,4 +1,4 @@
-### The iteration plan for week-8 for Blood Bank System using IOS is:  
+### The iteration plan for week-9 for Blood Bank System using IOS is:  
 **What tasks from the previous iteration plan did not get completed?**  
 1. User Interface Design(Modifications)  
 1. Functionalities that are not completed in demo-check  
