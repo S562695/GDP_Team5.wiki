@@ -14,14 +14,14 @@
 
 **Assignment of tasks:**  
 
-Member | Task | Verification
--- | -- | --
-Meghana Gade | Modify UI design in Home and live chat screen. | Verify UI home screen and chat screen. 
-Naga Lakshmi Konanki | Modify UI screen design in signUp,signIn screen and profile management screen. | Verify UI changes align with design.
-Greeshma Jale | Permit users to look for blood donors by location and blood type and make blood donation requests to available donors. | Verify whether users are permitted by location and blood type and make blood donation requests to available donors.
-Kalpana Bolla | Give authorized staff the ability to maintain and update donor data. | Verify that the donor data is updated.
-Anuradha Gudimetla | Permit people to critique and grade their donations. | Verify that user is allowed to provide feedback or reviews about their donation experience.
-Meghala Anumolu | Provide informational materials on the value of blood donation. | Verify that admin offers educational content to users about the importance, benefits, and impact of donating blood. 
+| Member             | Task                                                                                  | Verification                                          |
+|--------------------|---------------------------------------------------------------------------------------|-------------------------------------------------------|
+| Meghana Gade       | Adjust UI layout for Home and live chat screens.                                      | Confirm alignment of UI elements in home and chat screens. |
+| Naga Lakshmi Konanki | Update UI design for signUp, signIn, and profile management screens.                   | Ensure UI changes adhere to design specifications.     |
+| Greeshma Jale      | Enable users to search for blood donors by location and blood type, and request donations. | Verify functionality for users to search and request donations. |
+| Kalpana Bolla      | Authorize staff to maintain and update donor records.                                  | Validate the ability for authorized staff to update donor data. |
+| Anuradha Gudimetla | Allow users to provide feedback and ratings for donations.                              | Confirm that users can submit feedback on their donation experiences. |
+| Meghala Anumolu    | Present educational materials about the importance of blood donation.                   | Ensure users have access to educational content on blood donation benefits. |
 
 **Concrete Plan for Verification:**  
 
