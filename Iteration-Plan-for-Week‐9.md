@@ -22,3 +22,7 @@ Greeshma Jale | Permit users to look for blood donors by location and blood type
 Kalpana Bolla | Give authorized staff the ability to maintain and update donor data. | Verify that the donor data is updated.
 Anuradha Gudimetla | Permit people to critique and grade their donations. | Verify that user is allowed to provide feedback or reviews about their donation experience.
 Meghala Anumolu | Provide informational materials on the value of blood donation. | Verify that admin offers educational content to users about the importance, benefits, and impact of donating blood. 
+
+**Concrete Plan for Verification:**  
+
+->
