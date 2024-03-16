@@ -14,10 +14,10 @@
 2.	Creating a project in Xcode name it as “Blood Bank System”.  
 3.	Firebase Integration:  
 •	Register your app with Firebase:  
--	Create a Firebase project on the Firebase Console.  
--	In the center of the project overview page, click the iOS+ icon to launch the setup workflow.  
--	Enter the Blood Bank System app's bundle ID in the bundle ID field.  
--	Click on Register app.  
+          -> Create a Firebase project on the Firebase Console.  
+          -> In the center of the project overview page, click the iOS+ icon to launch the setup workflow.  
+          -> Enter the Blood Bank System app's bundle ID in the bundle ID field.  
+          -> Click on Register app.  
 •	Download the GoogleService-Info.plist file and add it to your Xcode project.  
 •	In Xcode, with your app project open, navigate to File > Add Packages.  
 •	When prompted, add the Firebase Apple platforms SDK repository:  
