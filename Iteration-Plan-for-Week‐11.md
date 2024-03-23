@@ -1,6 +1,5 @@
 ### The iteration plan for week-9 for Blood Bank System using IOS is:  
 **What tasks from the previous iteration plan did not get completed?**  
-# Tasks and Status
 
 | Tasks                                         | Status      |
 |-----------------------------------------------|-------------|
