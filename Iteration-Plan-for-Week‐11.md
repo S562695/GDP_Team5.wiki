@@ -25,21 +25,21 @@
 
 **Concrete Plan for Verification:**  
 
-1. _Unit Testing for User Registration Feature:_  
+* _Unit Testing for User Registration Feature:_  
 Write and run tests to confirm user registration works correctly.  
 Show the test results to confirm all tests passed.  
-_1. UI Testing for User Registration Feature:_  
+* _UI Testing for User Registration Feature:_  
 Check that the user registration screens look and behave as expected.   
 Confirm no UI issues are found during testing.  
-_1. Performance Testing for Authentication Feature:_  
+* _Performance Testing for Authentication Feature:_  
 Test the authentication feature to ensure it performs well under load.  
 Review performance metrics like response time and memory usage.  
-_1. Compatibility Testing for Blood Donor Search Feature:_  
+* _Compatibility Testing for Blood Donor Search Feature:_  
 Test the blood donor search across different iOS versions.  
 Confirm the feature works well on various devices.  
-_1. Unit Testing for Notification Feature:_  
+* _Unit Testing for Notification Feature:_  
 Write tests to verify the notification feature functions correctly.  
 Ensure all notification-related functionalities are tested thoroughly.  
-_1. Performance Testing for Emergency Contact Feature :_  
+* _Performance Testing for Emergency Contact Feature:_  
 Test the emergency contact feature to identify any performance issues.  
 Analyze performance metrics and optimize as needed.  
