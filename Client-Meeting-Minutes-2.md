@@ -16,27 +16,25 @@
 
 3. The client(Prof. Mark Chai) have asked many questions regarding our project on Blood Bank System in the Blood Bank System using IOS, Some of them are:
 
--> What is the progress of your app?
+    -> What is the progress of your app?
 
--> Try to Complete the documents(like deployment, developer etc.) for our app before the deadline.
+    -> Try to Complete the documents(like deployment, developer etc.) for our app before the deadline.
 
--> Prepare for the final presentation.
+    -> Prepare for the final presentation.
 
--> Prepare for technical demo(explanation of coding part).
+    -> Prepare for technical demo(explanation of coding part).
 
--> Lastly, The client asked to provide feedback regarding any difficulties or challenges encountered during the app development process to ensure we address them effectively.
+    -> Lastly, The client asked to provide feedback regarding any difficulties or challenges encountered during the app development process to ensure we address them effectively.
 
-4. 
+4. Everyone in our team tried to answer the questions the client asked in the client meeting.
 
--> Our team makes sure that we will complete our project and related documents within the given time. 
+    -> Our team makes sure that we will complete our project and related documents within the given time. 
 
--> Regarding the progress of our app, we have completed every functionality and designed our app based on the requirements
+    -> Regarding the progress of our app, we have completed every functionality and designed our app based on the requirements
 
--> We team-05 will make sure to practice well before the final presentation to avoid app crashing issues.
+    -> We team-05 will make sure to practice well before the final presentation to avoid app crashing issues.
 
--> Regarding challenges, we haven't encountered any major obstacles thus far. Our project design is proceeding smoothly, and we are currently in the testing phase to ensure the effective functionality of all features.
-
-Everyone in our team tried to answer the questions the client asked in the client meeting.
+    -> Regarding challenges, we haven't encountered any major obstacles thus far. Our project design is proceeding smoothly, and we are currently in the testing phase to ensure the effective functionality of all features.
 
 5. We will showcase the fully functional app, demonstrating all functionalities, along with a technical demo.
 
