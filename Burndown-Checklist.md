@@ -22,34 +22,34 @@
 
 Note: In XCode, Unit testing and UI testing are automated by importing XCTest, remaining tests can directly tests by following below steps:  
 
-* **Compatibility testing:**  
+**Compatibility testing:**  
 
-Compatibility testing ensures that your app works correctly on different devices and iOS versions.  
+    Compatibility testing ensures that your app works correctly on different devices and iOS versions.  
 Steps:  
 1. Test your app on different devices:
-* Connect various iOS devices to your Mac.
-* Run your app on each device to ensure compatibility.
-1. Test your app on different iOS versions:
-* Use simulators in Xcode to test your app on different iOS versions.
-* Check for any compatibility issues and address them accordingly.  
+    * Connect various iOS devices to your Mac.
+    * Run your app on each device to ensure compatibility.
+2. Test your app on different iOS versions:
+    * Use simulators in Xcode to test your app on different iOS versions.
+    * Check for any compatibility issues and address them accordingly.  
 
-* **Performance testing:**  
+**Performance testing:**  
 
-Performance testing assesses your app's responsiveness, stability, and resource usage under various conditions.
+    Performance testing assesses your app's responsiveness, stability, and resource usage under various conditions.
 Steps:
 1. Profile your app's performance:
-* Go to Product > Profile or use Instruments from Xcode > Open Developer Tool.
-* Choose appropriate profiling templates (e.g., Time Profiler, CPU Usage, Memory).
-* Run your app and analyze its performance metrics.
-1. Identify performance bottlenecks:
-* Use Instruments to identify areas of high CPU usage, memory leaks, or slow code execution.
-1. Optimize your app's performance:
-* Make necessary code optimizations based on profiling results.
-1. Repeat profiling and optimization iteratively to improve your app's performance.
+    * Go to Product > Profile or use Instruments from Xcode > Open Developer Tool.
+    * Choose appropriate profiling templates (e.g., Time Profiler, CPU Usage, Memory).
+    * Run your app and analyze its performance metrics.
+2. Identify performance bottlenecks:
+    * Use Instruments to identify areas of high CPU usage, memory leaks, or slow code execution.
+3. Optimize your app's performance:
+    * Make necessary code optimizations based on profiling results.
+4. Repeat profiling and optimization iteratively to improve your app's performance.
 
-* **Accessibility testing:**  
+**Accessibility testing:**  
 
-Accessibility testing ensures that your app is usable by people with disabilities.
+    Accessibility testing ensures that your app is usable by people with disabilities.
 Steps:
 1. Open your Xcode project.
 1. Enable Accessibility Inspector:
