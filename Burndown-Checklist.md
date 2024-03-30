@@ -20,7 +20,7 @@
 | 16. Allowing users to get Notifications, while using the application.                        | UI testing, Unit testing        | Completed(Has tests but needs more tests or fixes)           | [[Link to tests](link_to_tests)](https://github.com/S562695/Blood-Bank-System) |
 
 
-Note: In XCode, Unit testing and UI testing are automated by importing XCTest, remaining tests can directly tests by following below steps:  
+Note: In XCode, Unit testing and UI testing are automated by importing XCTest, remaining tests like compatibility testing, performance testing and accessibility testing can be directly tested by following the below steps in XCode with all the above functionalities:  
 
 **Compatibility testing:**  
 
