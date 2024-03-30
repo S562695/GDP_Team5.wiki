@@ -19,3 +19,42 @@
 | 15. Provide informational materials on the value of blood donation.                           | UI testing, Unit testing        | Completed(Untested)            | [[Link to tests](link_to_tests)](https://github.com/S562695/Blood-Bank-System) |
 | 16. Allowing users to get Notifications, while using the application.                        | UI testing, Unit testing        | Completed(Has tests but needs more tests or fixes)           | [[Link to tests](link_to_tests)](https://github.com/S562695/Blood-Bank-System) |
 
+
+Note: In XCode, Unit testing and UI testing are automated by importing XCTest, remaining tests can directly tests by following below steps:  
+
+* **Compatibility testing:**  
+
+Compatibility testing ensures that your app works correctly on different devices and iOS versions.  
+Steps:  
+1. Test your app on different devices:
+* Connect various iOS devices to your Mac.
+* Run your app on each device to ensure compatibility.
+1. Test your app on different iOS versions:
+* Use simulators in Xcode to test your app on different iOS versions.
+* Check for any compatibility issues and address them accordingly.  
+
+* **Performance testing:**  
+
+Performance testing assesses your app's responsiveness, stability, and resource usage under various conditions.
+Steps:
+1. Profile your app's performance:
+* Go to Product > Profile or use Instruments from Xcode > Open Developer Tool.
+* Choose appropriate profiling templates (e.g., Time Profiler, CPU Usage, Memory).
+* Run your app and analyze its performance metrics.
+1. Identify performance bottlenecks:
+* Use Instruments to identify areas of high CPU usage, memory leaks, or slow code execution.
+1. Optimize your app's performance:
+* Make necessary code optimizations based on profiling results.
+1. Repeat profiling and optimization iteratively to improve your app's performance.
+
+* **Accessibility testing:**  
+
+Accessibility testing ensures that your app is usable by people with disabilities.
+Steps:
+1. Open your Xcode project.
+1. Enable Accessibility Inspector:
+1. Go to Xcode > Open Developer Tool > Accessibility Inspector.
+1. Use Accessibility Inspector to analyze your app's accessibility features:
+1. Inspect elements to check for accessibility labels, traits, and values.
+1. Verify that your app's UI is navigable and understandable with VoiceOver.
+1. Make necessary improvements based on the Accessibility Inspector's feedback.
