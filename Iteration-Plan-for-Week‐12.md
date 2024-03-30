@@ -18,4 +18,17 @@
 
 **Assignment of tasks:**  
 
+Here's the assignment in table format:
+
+| Student | Task                                                                           | Verification                                    |
+|---------|--------------------------------------------------------------------------------|-------------------------------------------------|
+| Naga Lakshmi   | Complete routing and controller for blood donation views, write UI and unit tests | Demonstration of working features              |
+| Meghana     | Implement notification functionality, write unit tests, and conduct performance testing | Demonstration of notifications working         |
+| Anuradha | Implement live chat functionality, write unit and UI tests, and conduct performance testing | Demonstration of live chat working            |
+| Meghala     | Implement emergency contact feature, write unit and UI tests, and conduct performance testing | Demonstration of emergency feature working    |
+| Kalpana   | Implement chat or message tool feature, write unit and UI tests, and conduct performance testing | Demonstration of chat feature working         |
+| Greeshma    | Write UI tests for diseases list and conduct compatibility testing | Demonstration of disease list UI    |
+
+**Concrete Plan for Verification:**   
+
 
