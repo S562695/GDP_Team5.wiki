@@ -22,13 +22,40 @@ Here's the assignment in table format:
 
 | Student | Task                                                                           | Verification                                    |
 |---------|--------------------------------------------------------------------------------|-------------------------------------------------|
-| Naga Lakshmi   | Complete routing and controller for blood donation views, write UI and unit tests | Demonstration of working features              |
-| Meghana     | Implement notification functionality, write unit tests, and conduct performance testing | Demonstration of notifications working         |
-| Anuradha | Implement live chat functionality, write unit and UI tests, and conduct performance testing | Demonstration of live chat working            |
-| Meghala     | Implement emergency contact feature, write unit and UI tests, and conduct performance testing | Demonstration of emergency feature working    |
-| Kalpana   | Implement chat or message tool feature, write unit and UI tests, and conduct performance testing | Demonstration of chat feature working         |
-| Greeshma    | Write UI tests for diseases list and conduct compatibility testing | Demonstration of disease list UI    |
+| Naga Lakshmi   | Complete routing and controller for blood donation views, write UI and unit tests | Demonstration of working features and passing tests             |
+| Meghana     | Implement FAQ functionality, write unit tests, and conduct performance testing | Demonstration of FAQs working and passing test cases       |
+| Anuradha | Implement live chat functionality, write unit and UI tests, and conduct performance testing | Demonstration of live chat working and passing test case           |
+| Meghala     | Implement profile management, write unit and UI tests, and conduct performance testing | Demonstration of contact feature working and passing tests   |
+| Kalpana   | Implement scheduling appointment feature, write unit and UI tests, and conduct performance testing | Demonstration of appointment schedule feature working and passing tests         |
+| Greeshma    | Write UI tests for diseases list and conduct compatibility testing | Demonstration of disease list UI and compatible on different IOS versions   |
 
 **Concrete Plan for Verification:**   
 
+* _Unit Testing for Blood Donation Views Routing and Controller:_
+  - Develop and execute unit tests to verify routing and controller functionality for blood donation views.
+  - Ensure all tests pass successfully to confirm the correctness of the implemented features.
 
+* _FAQ Functionality Implementation:_
+  - Implement FAQ functionality within the application.
+  - Write unit tests to validate the functionality and conduct performance testing to ensure optimal performance.
+  - Demonstrate the functionality of FAQs and showcase passing test cases to confirm correctness.
+
+* _Live Chat Functionality Implementation:_
+  - Develop live chat functionality and execute unit and UI tests to validate its behavior.
+  - Conduct performance testing to ensure smooth operation under different conditions.
+  - Demonstrate the working live chat feature, showcasing passing test cases for validation.
+
+* _Profile Management Feature Implementation:_
+  - Implement profile management feature including user interface and backend functionality.
+  - Write unit and UI tests to ensure correctness and conduct performance testing for optimal performance.
+  - Demonstrate the functionality of profile management, highlighting passing test results.
+
+* _Scheduling Appointment Feature Implementation:_
+  - Develop scheduling appointment feature with associated UI and backend logic.
+  - Write unit and UI tests to verify correctness and conduct performance testing to ensure responsiveness.
+  - Demonstrate the working scheduling appointment feature and showcase passing test results.
+
+* _UI Testing and Compatibility Testing for Diseases List:_
+  - Write UI tests to evaluate the user interface of the diseases list.
+  - Conduct compatibility testing to ensure compatibility across different iOS versions.
+  - Demonstrate the diseases list UI and confirm compatibility on various iOS versions.
