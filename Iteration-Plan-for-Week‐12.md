@@ -14,4 +14,7 @@
 `All tasks outlined in the previous iteration plan have been successfully completed.  `
 
 **Which tasks from the previous iteration plan will you move to this current plan?**   
-In the previous iteration plan 
+> In the previous iteration plan, we have completed Unit testing, UI testing, performance testing, and compatibility testing for some functionalities. For this iteration plan, we are going to complete tests for the remaining functionalities.  
+
+**Assignment of tasks:**  
+
