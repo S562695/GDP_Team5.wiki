@@ -1,4 +1,4 @@
-# MS-Applied Computer Science Blood Bank System using IOS Project
+# Blood Bank System using IOS Project
 **Introduction:**
 Blood donors and patients can interact easily on a user-friendly platform thanks to the Blood Bank iOS application. Users may safely access valid credentials thanks to features like user registration, profile management, and authentication. Patients can search for donors by blood type using the program, and donors can receive notifications when requests for blood match up. The app simplifies the process of donating blood and facilitates vital relationships between blood donors and patients in need by emphasizing both accessibility and safety.
 
