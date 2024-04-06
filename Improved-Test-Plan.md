@@ -66,8 +66,8 @@
 ### Error Cases:
 
 **User Registration:**
-    * Error case: A network problem prevents the user from registering. 
-    * Error case: Insufficient permissions prevent the administrator from registering.
+   * Error case: A network problem prevents the user from registering. 
+*  Error case: Insufficient permissions prevent the administrator from registering.
 
 **Profile Management:**
    *  Fault case: A server fault prevents the profile from updating. 
