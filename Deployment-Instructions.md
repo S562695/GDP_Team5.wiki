@@ -7,7 +7,7 @@
 
 **Deployment Steps:**
 
-1.** Setup Development Environment:**
+1.**Setup Development Environment:**
    - Install XCode on macOS:
      - Download XCode from the App Store or Apple Developer website.
      - Follow the installation instructions provided by Apple.
