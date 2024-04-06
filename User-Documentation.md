@@ -78,6 +78,8 @@ The admin has to approve the request based on users (donors and recipients) info
 
 **12. User Rating**
 
+The user rating feature enables donors and recipients to provide feedback on their donation experience directly within the app. After completing a donation or receiving blood, users have the option to rate their overall experience based on various factors such as convenience, and satisfaction with the process.
+
 <img src="https://github.com/S562695/GDP_Team5/assets/123127936/677a1df8-04f5-4387-b527-43b82455ee0b" width="220px" alt="WhatsApp Image">
 
 
