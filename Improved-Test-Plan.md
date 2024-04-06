@@ -1,8 +1,8 @@
 ### # General Working Cases:
 
 **User Registration:**
-   Typical functioning scenario: A user registers using genuine credentials.
-   General functioning case: An administrator registers with the necessary rights.
+   * Typical functioning scenario: A user registers using genuine credentials.
+*    General functioning case: An administrator registers with the necessary rights.
 
 **Profile Management:**
    General working case: The user successfully updates their profile information.
