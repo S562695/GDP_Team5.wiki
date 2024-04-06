@@ -64,7 +64,7 @@ The application integrates a live chat feature, enabling users to engage in real
 
 **10. Schedule Appointments:**
 
-Want to donate blood? You can pick a time that works for you right in the app. Easy peasy.
+The scheduling feature within the Blood Bank iOS app provides users, particularly blood donors, with a user-friendly interface to book appointments for blood donation sessions. Upon accessing the scheduling section of the app, users are presented with options to select preferred dates, times, and locations for their donation appointments.
 
 <img src="https://github.com/S562695/GDP_Team5/assets/123127936/19eb6cff-5dc3-41f4-b505-a87e5e6b14e1" width="220px" alt="WhatsApp Image">
 
