@@ -48,3 +48,40 @@
 **Emergency Contact Feature:**
    1. Edge/special working case: GPS coordinates for the exact location are included in the emergency contact information.
    2. Edge/Special Working Case: Users who are blind or visually handicapped can hear an alert by pressing the emergency contact button.
+
+
+### Error Cases:
+
+User Registration:
+    1. Error case: A network problem prevents the user from registering. 
+    2. Error case: Insufficient permissions prevent the administrator from registering.
+
+**Profile Management:**
+fault case: A server fault prevents the profile from updating. 
+Problem case: When modifying donor data, the administrator receives an access denied error.
+
+
+**Authentication:**
+Error case: Incorrect login credentials cause the login attempt to fail. 
+Case of error: No two-factor authentication code is obtained.
+
+**Blood Donation Requests:**
+Error case: No donors were located in the specified area or blood type. 
+Error case: Network problems prevent notifications from being delivered.
+
+**Database Management:**
+Error case: Unauthorized users are not allowed to access the database. 
+Error case: Synchronization revealed data corruption problems.
+
+
+**FAQ Section and Inquiry Submission:**
+Error case: A server maintenance issue prevents the FAQ section from loading. 
+Error case: A server error occurred during the inquiry submission.
+
+**Live Chat Functionality:**
+Error case: Unexpected live chat disconnects. 
+Error case: A server overload prevents messages from being delivered.
+
+Emergency Contact Feature:
+Outdated emergency contact details are an example of an error. 
+Error case: When there is a network outage, contact information is unavailable.
