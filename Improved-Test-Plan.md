@@ -70,20 +70,16 @@
 *  Error case: Insufficient permissions prevent the administrator from registering.
 
 **Profile Management:**
-    *  Error case: A server error prevents the update of the profile.
-*      Case of error: When modifying donor data, the administrator receives an access denied message.
+    *  Error case: A server error prevents the update of the profile. When modifying donor data, the administrator receives an access denied message.
 
 **Authentication:**
-   *  Error case: Incorrect login credentials cause the login attempt to fail. 
-*     Case of error: No two-factor authentication code is obtained.
+   *  Error case: Incorrect login credentials cause the login attempt to fail. No two-factor authentication code is obtained.
 
 **Blood Donation Requests:**
-   *  Error case: No donors were located in the specified area or blood type. 
-*     Error case: Network problems prevent notifications from being delivered.
+   *  Error case: No donors were located in the specified area or blood type. Network problems prevent notifications from being delivered.
 
 **Database Management:**
-   *  Error case: Unauthorized users are not allowed to access the database. 
-*     Error case: Synchronization revealed data corruption problems.
+   *  Error case: Unauthorized users are not allowed to access the database. Synchronization revealed data corruption problems.
 
 
 **FAQ Section and Inquiry Submission:**
