@@ -85,6 +85,6 @@ The user rating feature enables donors and recipients to provide feedback on the
 
 **13. Logout:**
 
-The user can log out from the application by clicking on the logout button.
+To log out of the Blood Bank iOS app, users can navigate to the account settings section within the app.
 
 <img src="https://github.com/S562695/GDP_Team5/assets/123127936/94e354aa-2e7b-487b-bd8e-0c065d05c35d" width="220px" alt="WhatsApp Image">
