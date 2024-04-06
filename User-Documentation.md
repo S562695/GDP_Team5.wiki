@@ -40,7 +40,7 @@ If you're a donor or someone who needs blood, you can chat with each other right
 
 **6. Disease List:**
 
-The users can view and add a list of diseases.
+This feature aims to provide users, including both donors and patients, with essential information regarding the specific diseases for which blood donations are often necessary or beneficial.
 
 <img src="https://github.com/S562695/GDP_Team5/assets/123127936/28dd6644-0965-4539-8138-c53f756784a3" width="220px" alt="WhatsApp Image">
 
