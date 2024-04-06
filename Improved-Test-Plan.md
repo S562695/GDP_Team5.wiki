@@ -70,8 +70,8 @@
 *  Error case: Insufficient permissions prevent the administrator from registering.
 
 **Profile Management:**
-     * Fault case: A server fault prevents the profile from updating. 
-*      Problem case: When modifying donor data, the administrator receives an access denied error.
+    *  Error case: A server error prevents the update of the profile.
+*      Case of error: When modifying donor data, the administrator receives an access denied message.
 
 **Authentication:**
    *  Error case: Incorrect login credentials cause the login attempt to fail. 
