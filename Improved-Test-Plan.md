@@ -1,4 +1,4 @@
-### # General Working Cases:
+###  General Working Cases:
 
 **User Registration:**
    * Typical functioning scenario: A user registers using genuine credentials.
